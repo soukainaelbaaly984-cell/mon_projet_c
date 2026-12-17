@@ -27,5 +27,7 @@ int main() {
     // Nouveau test - TP 6.1
     printf("\n--- Nouveau test ---\n");
     printf("Test : 20 + 10 = %d\n", addition(20, 10));
+        // Amelioration de la fonction division - TP 6.2
+    printf("Test division : 20 / 4 = %.2f\n", division(20, 4));
     return 0;
 }
