@@ -24,6 +24,8 @@ int main() {
 
     printf("\nNouvelles valeurs : x = %d, y = %d\n", x, y);
     printf("Addition : %d + %d = %d\n", x, y, addition(x, y));
-
+    // Nouveau test - TP 6.1
+    printf("\n--- Nouveau test ---\n");
+    printf("Test : 20 + 10 = %d\n", addition(20, 10));
     return 0;
 }
